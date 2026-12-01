@@ -293,6 +293,7 @@ git config --global credential.helper manager
 | [0349-intersection-of-two-arrays](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0506-relative-ranks) |
 | [0832-flipping-an-image](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0832-flipping-an-image) |
 | [0877-stone-game](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0877-stone-game) |
 | [1470-shuffle-the-array](https://github.com/Dhruvkumar-09/Leetcode/tree/master/1470-shuffle-the-array) |
@@ -374,6 +375,7 @@ git config --global credential.helper manager
 | [0389-find-the-difference](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0506-relative-ranks) |
 ## Geometry
 |  |
 | ------- |
@@ -408,4 +410,8 @@ git config --global credential.helper manager
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0455-assign-cookies) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/Dhruvkumar-09/Leetcode/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
